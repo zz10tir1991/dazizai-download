@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "package": "org.dazizai.u19.prod",
-  "versionCode": 100150,
+  "versionCode": 100151,
   "versionName": "1.6",
   "notes": [
-    "「我的空间」新增「检查更新」，可查看新版本和更新说明。",
-    "发现新版后可直接下载 APK，再按安卓系统提示覆盖安装。"
+    "安心时刻开始约 3 秒后，自动收起返回按钮和底部卡片。",
+    "轻点画面即可重新显示操作。"
   ],
-  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100150_Release.apk",
-  "bytes": 52443960,
-  "sha256": "884c95f7cbcfc349849bd2c9f69abc8bf05277a718412bf9aff16f05a3d059b7",
-  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100150/DZZ_1.6_100150_Release.apk"
+  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100151_Release.apk",
+  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100151/DZZ_1.6_100151_Release.apk",
+  "bytes": 52444248,
+  "sha256": "6b981cc3167e8b7b7fb0419d569dfccf1b961d930c59b54683d38e61d03c4a46"
 }
