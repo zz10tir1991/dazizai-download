@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "package": "org.dazizai.ios",
-  "versionCode": 100157,
+  "versionCode": 100158,
   "versionName": "1.6",
   "notes": [
-    "「我的空间」右上角新增「检查更新」，可查看当前版本和新版说明，并打开官网安装指南。",
-    "每天首次打开或回到应用静默检查版本。发现新版时首页设置按钮显示红点，点进设置即清除。"
+    "首页与修行、坐禅、知识和资料页统一底部导航栏尺寸。",
+    "学习片段从自然段选取完整句子，首页完整显示，可点回原文。"
   ],
-  "bytes": 55194715,
-  "sha256": "b7441166a550cfeaa1da7358b17b6dc76be101b0466f292edd1b5a26a2c17928",
-  "ipaUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DazizaiIOS-100157-unsigned.ipa",
-  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/ios-1.6-100157/DazizaiIOS-100157-unsigned.ipa",
+  "bytes": 55196040,
+  "sha256": "65ba8c878bfaeded945c93d93ed51d01731b3a9e1fb3a247cd388bea030695ba",
+  "ipaUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DazizaiIOS-100158-unsigned.ipa",
+  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/ios-1.6-100158/DazizaiIOS-100158-unsigned.ipa",
   "installGuide": "https://zz10tir1991.github.io/dazizai-download/#ios-install"
 }

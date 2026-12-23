@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "package": "org.dazizai.u19.prod",
-  "versionCode": 100153,
+  "versionCode": 100154,
   "versionName": "1.6",
   "notes": [
-    "每天首次打开或回到应用时自动检查版本，发现新版会在首页设置按钮上显示红点。",
-    "点进设置后收起该版本的红点，仍可手动查看更新说明并下载 APK。"
+    "温故知新、随机学习和资料里的「抽一段」优先选取完整句子，避开标题和断句。",
+    "首页显示完整摘录，点击可回到原文。已有的收藏和学习记录仍可查看。"
   ],
-  "bytes": 52445364,
-  "sha256": "df542bfe427565e9b35fb3a860d6436599e65c1d72bfa5310e134b1fb794b749",
-  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100153_Release.apk",
-  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100153/DZZ_1.6_100153_Release.apk"
+  "bytes": 52446468,
+  "sha256": "c4a2ea5a8af4143cd21929c6379a92d226f3588a8b2aa9e8fc33a38761b825c8",
+  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100154_Release.apk",
+  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100154/DZZ_1.6_100154_Release.apk"
 }

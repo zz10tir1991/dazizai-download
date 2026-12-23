@@ -1,14 +1,14 @@
 [
   {
-    "filename": "DZZ_1.6_100153_Release.apk",
-    "releaseTag": "android-1.6-100153",
-    "sha256": "df542bfe427565e9b35fb3a860d6436599e65c1d72bfa5310e134b1fb794b749",
-    "bytes": 52445364
+    "filename": "DZZ_1.6_100154_Release.apk",
+    "releaseTag": "android-1.6-100154",
+    "sha256": "c4a2ea5a8af4143cd21929c6379a92d226f3588a8b2aa9e8fc33a38761b825c8",
+    "bytes": 52446468
   },
   {
-    "filename": "DazizaiIOS-100157-unsigned.ipa",
-    "releaseTag": "ios-1.6-100157",
-    "sha256": "b7441166a550cfeaa1da7358b17b6dc76be101b0466f292edd1b5a26a2c17928",
-    "bytes": 55194715
+    "filename": "DazizaiIOS-100158-unsigned.ipa",
+    "releaseTag": "ios-1.6-100158",
+    "sha256": "65ba8c878bfaeded945c93d93ed51d01731b3a9e1fb3a247cd388bea030695ba",
+    "bytes": 55196040
   }
 ]
