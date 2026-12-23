@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "package": "org.dazizai.ios",
+  "versionCode": 100157,
+  "versionName": "1.6",
+  "notes": [
+    "「我的空间」右上角新增「检查更新」，可查看当前版本和新版说明，并打开官网安装指南。",
+    "每天首次打开或回到应用静默检查版本。发现新版时首页设置按钮显示红点，点进设置即清除。"
+  ],
+  "bytes": 55194715,
+  "sha256": "b7441166a550cfeaa1da7358b17b6dc76be101b0466f292edd1b5a26a2c17928",
+  "ipaUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DazizaiIOS-100157-unsigned.ipa",
+  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/ios-1.6-100157/DazizaiIOS-100157-unsigned.ipa",
+  "installGuide": "https://zz10tir1991.github.io/dazizai-download/#ios-install"
+}

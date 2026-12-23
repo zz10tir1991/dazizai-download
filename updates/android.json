@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "package": "org.dazizai.u19.prod",
-  "versionCode": 100152,
+  "versionCode": 100153,
   "versionName": "1.6",
   "notes": [
-    "「检查更新」入口移到「我的空间」右上角，使用图标加文字按钮。",
-    "点开可查看当前版本和更新说明，有新版时可以下载安装包。"
+    "每天首次打开或回到应用时自动检查版本，发现新版会在首页设置按钮上显示红点。",
+    "点进设置后收起该版本的红点，仍可手动查看更新说明并下载 APK。"
   ],
-  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100152_Release.apk",
-  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100152/DZZ_1.6_100152_Release.apk",
-  "bytes": 52444508,
-  "sha256": "443f77d40cc54a3ecd5ad5a626df752e685315a048de32da0358fa87997da7f3"
+  "bytes": 52445364,
+  "sha256": "df542bfe427565e9b35fb3a860d6436599e65c1d72bfa5310e134b1fb794b749",
+  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100153_Release.apk",
+  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100153/DZZ_1.6_100153_Release.apk"
 }
