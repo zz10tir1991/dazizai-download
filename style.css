@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+  --paper:#f7f5ed;
+  --ink:#192f28;
+  --muted:#456157;
+  --green:#275442;
+  --edge:#dfdfd2;
+  --panel:#fffdf7;
+  --display:"Songti SC", "Noto Serif CJK SC", "SimSun", "Microsoft YaHei", serif;
+  --body:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 var(--body); }
+a { color:inherit; text-decoration:none; }
+a:focus-visible, summary:focus-visible { outline:3px solid #7c692b; outline-offset:4px; }
+h1,h2,h3,p { margin:0; }
+img { max-width:100%; display:block; }
+.wrap { width:min(1120px,calc(100% - 48px)); margin-inline:auto; }
+.skip { position:fixed; left:12px; top:12px; z-index:3; padding:8px 12px; background:#fff; transform:translateY(-200%); }
+.skip:focus { transform:none; }
+.site-header { border-bottom:1px solid var(--edge); }
+.header-row { display:flex; align-items:center; justify-content:space-between; gap:14px; min-height:70px; }
+.brand { display:inline-flex; gap:10px; align-items:center; font:700 22px/1.2 var(--display); letter-spacing:.03em; }
+.brand-mark { display:grid; place-items:center; width:34px; height:34px; border-radius:11px; background:var(--green); color:#fff3cd; font-size:20px; }
+nav { display:flex; gap:clamp(12px,4vw,34px); align-items:center; font-size:14px; }
+nav a { padding-block:12px; }
+nav a:hover, .footer a:hover { text-decoration:underline; text-underline-offset:4px; }
+.hero { position:relative; display:grid; grid-template-columns:51% 49%; align-items:center; min-height:485px; margin-top:24px; overflow:hidden; border-radius:28px; background:#e6ede3; isolation:isolate; }
+.hero-copy { position:relative; z-index:2; padding:46px 0 46px clamp(36px,7vw,84px); }
+.hero h1 { font:700 clamp(48px,7vw,84px)/1.2 var(--display); letter-spacing:.045em; }
+.hero-tagline { margin-top:14px; font:600 clamp(21px,3vw,32px)/1.4 var(--display); }
+.hero-description { margin-top:16px; max-width:350px; line-height:1.65; color:#354f44; }
+.mobile-break { display:none; }
+.hero-link { display:inline-flex; align-items:center; gap:16px; min-height:46px; margin-top:22px; border-bottom:1px solid #5c7568; font-size:15px; font-weight:750; }
+.hero-link:hover { border-color:var(--green); color:var(--green); }
+.hero-art { position:absolute; inset:0; overflow:hidden; background:linear-gradient(90deg,#e6ede3 18%,#e6ede3 36%,#e6ede3ae 48%,transparent 72%), url("./assets/morning-lake.webp") right top 45% / min(70%,680px) auto no-repeat; }
+.phone { position:absolute; top:9%; left:68%; width:188px; transform:translateX(-50%) rotate(7deg); padding:6px; background:#152c24; border-radius:30px; box-shadow:0 20px 40px #17352d75; }
+.phone img { width:100%; height:auto; border-radius:24px; }
+.downloads, .help { margin-top:46px; scroll-margin-top:20px; }
+h2 { font:700 clamp(27px,4vw,38px)/1.3 var(--display); letter-spacing:.02em; margin-bottom:16px; }
+.download-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.download-card { display:flex; flex-direction:column; padding:22px; border:1px solid var(--edge); background:var(--panel); border-radius:22px; }
+.card-heading { display:flex; align-items:center; gap:13px; }
+.platform-mark { display:grid; flex:none; place-items:center; width:44px; height:44px; border:1px solid #cfd8ca; border-radius:14px; background:#e7ede1; color:#244d3c; font-weight:780; }
+.android-mark span { width:20px; height:25px; display:grid; place-items:center; border:1.5px solid currentColor; border-radius:5px; line-height:1; font-size:13px; }
+.ios-mark { background:#f2ebd7; border-color:#e1d7bc; color:#55492e; font-size:12px; }
+h3 { font-size:22px; line-height:1.25; }
+.version { color:var(--muted); font-size:13px; margin-top:3px; font-variant-numeric:tabular-nums; }
+.download-card>p { margin:16px 0 20px; color:var(--muted); font-size:14px; }
+.button { display:flex; gap:12px; align-items:center; justify-content:space-between; min-height:52px; padding:9px 15px; margin-top:auto; border:1px solid var(--green); border-radius:12px; font-weight:750; line-height:1.45; }
+.button-primary { background:var(--green); color:#fffdf3; }
+.button-secondary { color:var(--green); background:#edf2e9; }
+.button-primary:hover { background:#1c4233; }
+.button-secondary:hover { background:#e0eadc; }
+.button span { font-size:20px; }
+.help { margin-bottom:54px; }
+details { border-block-start:1px solid #d8ddcf; }
+details:last-child { border-block-end:1px solid #d8ddcf; }
+summary { font-weight:650; cursor:pointer; padding:15px 36px 15px 0; position:relative; min-height:49px; list-style:none; }
+summary::-webkit-details-marker { display:none; }
+summary::after { content:"＋"; position:absolute; right:3px; top:14px; color:var(--green); }
+details[open] summary::after { content:"−"; }
+.help-body { max-width:690px; padding:0 14px 17px 0; color:var(--muted); }
+.help-body ol { padding-left:1.4em; margin-top:0; }
+.help-body li+li { margin-top:5px; }
+.text-link { display:inline-flex; align-items:center; gap:6px; color:var(--green); text-decoration:underline; text-underline-offset:4px; min-height:44px; }
+.checksums p+p { margin-top:10px; }
+code { display:block; overflow-wrap:anywhere; color:var(--ink); }
+.footer { display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid var(--edge); padding:20px 0 max(24px,env(safe-area-inset-bottom)); color:var(--muted); font-size:14px; }
+.footer .brand { color:var(--ink); font-size:18px; }
+@media (max-width:720px) {
+  .wrap { width:calc(100% - 32px); }
+  .header-row { min-height:60px; }
+  .brand { font-size:19px; }
+  .brand-mark { width:30px; height:30px; }
+  .hero { margin-top:15px; grid-template-columns:59% 41%; min-height:310px; border-radius:22px; }
+  .hero-copy { padding:24px 0 24px 19px; }
+  .hero h1 { font-size:clamp(31px,10.5vw,58px); letter-spacing:.015em; }
+  .hero-tagline { font-size:clamp(16px,4.7vw,23px); margin-top:9px; }
+  .hero-description { font-size:13px; line-height:1.8; margin-top:10px; }
+  .mobile-break { display:initial; }
+  .hero-link { margin-top:10px; font-size:14px; min-height:39px; }
+  .hero-art { background:linear-gradient(90deg,#e6ede3 16%,#e6ede3f6 31%,#e6ede3ab 49%,transparent 80%),url("./assets/morning-lake.webp") right center / 70% auto no-repeat; }
+  .phone { top:50%; left:77%; width:clamp(86px,29vw,144px); padding:4px; border-radius:17px; transform:translate(-50%,-50%) rotate(6deg); box-shadow:0 9px 18px #17352d70; }
+  .phone img { border-radius:13px; }
+  .downloads,.help { margin-top:28px; }
+  h2 { margin-bottom:11px; }
+  .download-grid { grid-template-columns:1fr; gap:11px; }
+  .download-card { padding:15px; border-radius:17px; }
+  .download-card>p { margin:9px 0 12px; }
+  h3 { font-size:19px; }
+  .button { min-height:48px; }
+  .help { margin-bottom:32px; }
+}
+@media (max-width:355px) {
+  .wrap { width:calc(100% - 24px); }
+  .hero-copy { padding-left:13px; }
+  .hero-description { font-size:12px; }
+  .hero { min-height:268px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
