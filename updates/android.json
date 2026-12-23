@@ -7,7 +7,8 @@
     "「我的空间」新增「检查更新」，可查看新版本和更新说明。",
     "发现新版后可直接下载 APK，再按安卓系统提示覆盖安装。"
   ],
-  "apkUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100150/DZZ_1.6_100150_Release.apk",
+  "apkUrl": "https://zz10tir1991.github.io/dazizai-download/downloads/DZZ_1.6_100150_Release.apk",
   "bytes": 52443960,
-  "sha256": "884c95f7cbcfc349849bd2c9f69abc8bf05277a718412bf9aff16f05a3d059b7"
+  "sha256": "884c95f7cbcfc349849bd2c9f69abc8bf05277a718412bf9aff16f05a3d059b7",
+  "fallbackUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100150/DZZ_1.6_100150_Release.apk"
 }

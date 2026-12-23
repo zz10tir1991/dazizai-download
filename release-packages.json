@@ -1,0 +1,14 @@
+[
+  {
+    "filename": "DZZ_1.6_100150_Release.apk",
+    "releaseTag": "android-1.6-100150",
+    "sha256": "884c95f7cbcfc349849bd2c9f69abc8bf05277a718412bf9aff16f05a3d059b7",
+    "bytes": 52443960
+  },
+  {
+    "filename": "DazizaiIOS-100156-unsigned.ipa",
+    "releaseTag": "ios-1.6-100156",
+    "sha256": "7c9135adb4e88e742f82252ad4e758df556be66192a71f7663340d80853ce14c",
+    "bytes": 55191699
+  }
+]
