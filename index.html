@@ -8,7 +8,7 @@
   <title>大自在禅｜给日常留一点安静</title>
   <meta property="og:title" content="大自在禅｜给日常留一点安静">
   <meta property="og:description" content="看看坐禅计时、电子木鱼、安心时刻和师语录。下载安卓 APK 和 iPhone 安装包。">
-  <link rel="stylesheet" href="./style.css?v=2">
+  <link rel="stylesheet" href="./style.css?v=3">
   <script src="./wechat.js?v=2" defer></script>
 </head>
 <body>
@@ -119,13 +119,65 @@
               <div class="platform-mark ios-mark" aria-hidden="true">iOS</div>
               <div><h3>iPhone / iPad</h3><p class="version">1.6（100156） · IPA · 55.2 MB</p></div>
             </div>
-            <p>未签名。下载后用全能签签名，再安装。</p>
-            <a class="button button-secondary package-download" href="./downloads/DazizaiIOS-100156-unsigned.ipa" download>下载 iOS 未签名 IPA <span aria-hidden="true">↓</span></a>
+            <p>未签名，需要有效的 Apple 签名材料。</p>
+            <a class="text-link ios-guide-link" href="#ios-install">首次安装先看指南 <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary package-download" id="ios-ipa-download" href="./downloads/DazizaiIOS-100156-unsigned.ipa" download>下载 iOS 未签名 IPA <span aria-hidden="true">↓</span></a>
             <a class="text-link package-download" href="https://github.com/zz10tir1991/dazizai-download/releases/download/ios-1.6-100156/DazizaiIOS-100156-unsigned.ipa" download>GitHub Releases 备用下载 <span aria-hidden="true">↗</span></a>
           </article>
         </div>
       </div>
     </section>
+
+    <section class="wrap ios-guide" id="ios-install" aria-labelledby="ios-install-title">
+      <div class="section-intro">
+        <h2 id="ios-install-title">iPhone / iPad 安装指南</h2>
+        <p>第一次安装请按这三个步骤走。建议用 Safari 打开本页。</p>
+      </div>
+      <ol class="ios-steps">
+        <li>
+          <h3>准备签名工具和有效的签名材料</h3>
+          <p>如果你已从可信来源安装全能签，并有适用于这台设备和大自在禅的有效 Apple 签名材料，就可以继续。请核对证书由 Apple 签发，预置描述文件与证书、应用和设备匹配。个人测试开发者可按 Apple 的流程给已登记设备生成描述文件。</p>
+          <p>手头还没有工具或签名材料时，请先向应用发布者确认是否有已签名构建或 TestFlight 邀请。第三方工具的免费和付费选项以各自条款为准。付费本身无法证明来源可信、证书有效或支持你的设备。</p>
+          <a class="text-link" href="https://developer.apple.com/help/account/provisioning-profiles/create-an-ad-hoc-provisioning-profile/">查看 Apple 已登记设备的签名要求 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li>
+          <h3>从官网下载 IPA</h3>
+          <p>下载完成后，在 iPhone 的「文件 → 下载项」或 Safari 的下载列表找到 IPA。从微信打开的用户，可以先点右上角「···」，选择「在 Safari 中打开」或「在浏览器打开」。</p>
+          <a class="button button-secondary" href="#ios-ipa-download">去下载区选 IPA <span aria-hidden="true">↑</span></a>
+        </li>
+        <li>
+          <h3>在签名工具里导入、签名和安装</h3>
+          <p>在已安装的全能签中打开「文件」页，导入刚下载的 IPA。从「应用 → 未签名」选择大自在禅，用适用的有效签名材料完成签名，再从「已签名」列表点「安装」。</p>
+          <p>如果 iOS 弹出安装确认，核对应用名称是「大自在禅」再确认。返回主屏幕等待安装完成。不同版本的签名工具，菜单名称可能略有不同。</p>
+        </li>
+      </ol>
+      <div class="ios-safety">
+        <h3>看到这些提示，先看清再点</h3>
+        <details>
+          <summary>描述文件或 VPN 与设备管理</summary>
+          <div class="help-body">
+            <p>签名使用的 <code>.mobileprovision</code> 是预置描述文件，用来授权指定应用和设备。网页请求你在系统设置里安装的 <code>.mobileconfig</code> 是配置描述文件，可以更改设备设置。如果来源、用途或权限看不明白，请取消安装。陌生的设备管理、DNS、VPN 或根证书配置也先取消。</p>
+            <a class="text-link" href="https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios">Apple 的配置描述文件说明 <span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+        <details>
+          <summary>证书密码、锁屏密码或验证码</summary>
+          <div class="help-body">
+            <p>导入自己的 <code>.p12</code> 证书文件时，签名工具可能要求该文件的密码，由证书持有人设置。设备锁屏密码只在你预期且确认无误的 Apple 系统界面输入。任何第三方网页、工具或客服索要 Apple 账户密码、短信验证码或锁屏密码时，请停止操作。</p>
+          </div>
+        </details>
+        <details>
+          <summary>重启、信任开发者或提示无法验证</summary>
+          <div class="help-body">
+            <p>重启不是每个人都要做的步骤。你所在单位正式提供的企业应用，部分 iOS 版本会在系统设置里显示「允许并重新启动」。只有确认应用由该机构提供，且开发者名称与你预期一致，再按该机构和 Apple 的说明操作。遇到「无法验证应用」或证书失效，请联系提供方更换有效构建。</p>
+            <a class="text-link" href="https://support.apple.com/zh-cn/118254">Apple 的企业应用验证说明 <span aria-hidden="true">↗</span></a>
+          </div>
+        </details>
+      </div>
+      <p class="ios-guide-note">面向普通用户，TestFlight 可以省去每人自行签名。使用时需要发布者提供有效邀请。<a class="text-link" href="https://developer.apple.com/testflight/">了解 Apple TestFlight <span aria-hidden="true">↗</span></a></p>
+    </section>
+
+
 
     <section id="install" class="wrap help" aria-labelledby="help-title">
       <div class="section-intro"><h2 id="help-title">安装帮助</h2></div>
@@ -136,15 +188,8 @@
         </div>
       </details>
       <details>
-        <summary>iPhone 下载后怎么安装？</summary>
-        <div class="help-body">
-          <ol>
-            <li>下载 IPA 后，在「文件 → 下载项」找到它。</li>
-            <li>打开全能签，从「文件」页导入 IPA。请先准备可用的证书和匹配的描述文件。</li>
-            <li>在「应用 → 未签名」选择大自在禅并签名，再到「已签名」点「安装」。</li>
-          </ol>
-          <a class="text-link" href="./assets/iphone-install-guide.png">查看全能签安装长图 <span aria-hidden="true">↗</span></a>
-        </div>
+        <summary>iPhone 安装和签名</summary>
+        <div class="help-body"><a class="text-link" href="#ios-install">打开 iPhone 安装指南</a></div>
       </details>
       <details>
         <summary>安卓下载后怎么安装？</summary>
