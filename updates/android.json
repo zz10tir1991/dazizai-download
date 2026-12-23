@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "package": "org.dazizai.u19.prod",
+  "versionCode": 100132,
+  "versionName": "1.6",
+  "notes": [
+    "「我的空间」新增「检查更新」，可以在应用内查看最新版本和更新说明。",
+    "发现新版本后，可直接下载 APK，完成后按系统提示覆盖安装。"
+  ],
+  "apkUrl": "https://github.com/zz10tir1991/dazizai-download/releases/download/android-1.6-100132/DZZ_1.6_100132_Release.apk",
+  "bytes": 54542933,
+  "sha256": "a2390bec3a6cd7bfa00028cd561717489294c26cb837ca256bdfcb1d8c5ed906"
+}
