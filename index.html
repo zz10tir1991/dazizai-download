@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5ed">
-  <meta name="description" content="大自在禅官方下载。下载安卓 APK 或 iPhone 未签名 IPA，查看微信和全能签安装指引。">
-  <title>大自在禅 · 官方下载</title>
-  <link rel="stylesheet" href="./style.css">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="大自在禅。用坐禅计时、电子木鱼、安心时刻和师语录陪伴每日修习。提供安卓 APK 和 iOS 未签名 IPA 下载。">
+  <title>大自在禅｜给日常留一点安静</title>
+  <meta property="og:title" content="大自在禅｜给日常留一点安静">
+  <meta property="og:description" content="看看坐禅计时、电子木鱼、安心时刻和师语录。下载安卓 APK 和 iPhone 安装包。">
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script src="./wechat.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#download">跳到下载</a>
@@ -16,51 +19,118 @@
         <span class="brand-mark" aria-hidden="true">禅</span><span>大自在禅</span>
       </a>
       <nav aria-label="网站导航">
-        <a href="#download">下载</a><a href="#install">安装帮助</a>
+        <a href="#features">功能</a><a href="#install">安装帮助</a>
       </nav>
+      <a class="nav-download" href="#download">下载应用</a>
     </div>
+    <aside class="wechat-banner" id="wechat-banner" hidden aria-label="微信下载提示">
+      <div class="wrap wechat-row">
+        <p>你正在微信中浏览。下载请点右上角「···」，选择「在浏览器打开」。</p>
+        <button type="button" id="wechat-help">查看步骤</button>
+      </div>
+    </aside>
   </header>
-  <main class="wrap">
+
+  <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">大自在禅</h1>
-        <p class="hero-tagline">给日常留一点安静。</p>
-        <p class="hero-description">坐禅计时、电子木鱼、安心时刻<br class="mobile-break">和师语录，随手可用。</p>
-        <a class="hero-link" href="#download">选择安装包 <span aria-hidden="true">↓</span></a>
+      <div class="wrap hero-copy">
+        <h1 id="hero-title">给日常留一点安静</h1>
+        <p>从一座坐禅、一声木鱼，到把老师的话留在手边。</p>
+        <a class="button button-primary" href="#download">下载大自在禅 <span aria-hidden="true">↓</span></a>
+        <a class="hero-more" href="#features">看看应用长什么样</a>
       </div>
-      <div class="hero-art">
-        <div class="phone"><img src="./assets/app-home.webp" width="390" height="844" alt="大自在禅首页，包含今日警策、每日功课和坐禅入口"></div>
-      </div>
-    </section>
-
-    <section id="download" class="downloads" aria-labelledby="download-title">
-      <h2 id="download-title">下载安装</h2>
-      <div class="download-grid">
-        <article class="download-card">
-          <div class="card-heading">
-            <div class="platform-mark android-mark" aria-hidden="true"><span>↙</span></div>
-            <div><h3>安卓</h3><p class="version">1.6（100131） · APK · 54.5 MB</p></div>
-          </div>
-          <p>下载后打开 APK，按系统提示安装。</p>
-          <a class="button button-primary" href="https://github.com/zz10tir1991/dazizai-download/releases/download/download-1.6/DZZ_1.6_100131_Release.apk" download>下载安卓 APK <span aria-hidden="true">↓</span></a>
-        </article>
-        <article class="download-card">
-          <div class="card-heading">
-            <div class="platform-mark ios-mark" aria-hidden="true"><span>iOS</span></div>
-            <div><h3>iPhone / iPad</h3><p class="version">1.6（100155） · IPA · 55.2 MB</p></div>
-          </div>
-          <p>未签名。下载后用全能签签名，再安装。</p>
-          <a class="button button-secondary" href="https://github.com/zz10tir1991/dazizai-download/releases/download/download-1.6/DazizaiIOS-100155-unsigned.ipa" download>下载 iOS 未签名 IPA <span aria-hidden="true">↓</span></a>
-        </article>
+      <div class="hero-scene" aria-label="大自在禅首页、坐禅和安心时刻界面预览">
+        <div class="devices">
+          <div class="device device-left"><img src="./assets/feature-timer.webp" alt="坐禅计时页面，显示正计时和倒计时" width="402" height="874"></div>
+          <div class="device device-right"><img src="./assets/feature-guard.webp" alt="安心时刻的金色书法界面" width="402" height="874"></div>
+          <div class="device device-center"><img src="./assets/app-home.webp" alt="大自在禅首页，显示今日警策、每日功课和坐禅入口" width="402" height="874" fetchpriority="high"></div>
+        </div>
       </div>
     </section>
 
-    <section id="install" class="help" aria-labelledby="help-title">
-      <h2 id="help-title">安装帮助</h2>
-      <details>
+    <section class="wrap feature-section" id="features" aria-labelledby="features-title">
+      <div class="section-intro">
+        <h2 id="features-title">日常修习，从这里开始</h2>
+        <p>点击界面图，可以查看完整画面。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature feature-timer">
+          <div class="feature-copy">
+            <h3>坐禅计时</h3>
+            <p>选好时长，或者用正计时。一次一座，留下自己的练习记录。</p>
+          </div>
+          <a class="feature-screen" href="./assets/feature-timer.webp" aria-label="查看坐禅计时大图">
+            <img src="./assets/feature-timer.webp" alt="坐禅计时，可选 10 至 90 分钟" width="402" height="874" loading="lazy">
+          </a>
+        </article>
+        <article class="feature feature-guard">
+          <div class="feature-copy">
+            <h3>安心时刻</h3>
+            <p>留五到二十分钟给自己。全屏金色书法，陪伴音随时开关。</p>
+          </div>
+          <a class="feature-screen" href="./assets/feature-guard.webp" aria-label="查看安心时刻大图">
+            <img src="./assets/feature-guard.webp" alt="全屏金色书法，底部是计时和陪伴音控制" width="402" height="874" loading="lazy">
+          </a>
+        </article>
+        <article class="feature feature-woodfish">
+          <div class="feature-copy">
+            <h3>电子木鱼</h3>
+            <p>轻触一下，响一声、计一次。可以切换音色，也可以安静地敲。</p>
+          </div>
+          <a class="feature-screen" href="./assets/feature-woodfish.webp" aria-label="查看电子木鱼大图">
+            <img src="./assets/feature-woodfish.webp" alt="电子木鱼沉浸界面，显示本次与累计次数" width="402" height="874" loading="lazy">
+          </a>
+        </article>
+        <article class="feature feature-quotes">
+          <div class="feature-copy">
+            <h3>师语录</h3>
+            <p>把老师的教诲记下来，按主题分类、编辑和收藏，想起时再翻一翻。</p>
+          </div>
+          <a class="feature-screen" href="./assets/feature-quotes.webp" aria-label="查看师语录大图">
+            <img src="./assets/feature-quotes.webp" alt="师语录列表，提供分类、收藏和新增语录" width="402" height="874" loading="lazy">
+          </a>
+        </article>
+      </div>
+      <div class="other-features" aria-label="更多功能">
+        <article><h3>一念</h3><p>随手记下当下的念头。</p></article>
+        <article><h3>复盘与觉照</h3><p>回顾今天，留意自己如何应对境遇。</p></article>
+        <article><h3>资料与音乐</h3><p>阅读导入的资料，在音乐室听一段陪伴音。</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2 id="download-title">下载大自在禅</h2>
+          <p>选择适合你手机的安装包。</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card">
+            <div class="card-heading">
+              <div class="platform-mark android-mark" aria-hidden="true">A</div>
+              <div><h3>安卓</h3><p class="version">1.6（100131） · APK · 54.5 MB</p></div>
+            </div>
+            <p>下载后打开 APK，按系统提示安装。</p>
+            <a class="button button-primary package-download" href="https://github.com/zz10tir1991/dazizai-download/releases/download/download-1.6/DZZ_1.6_100131_Release.apk" download>下载安卓 APK <span aria-hidden="true">↓</span></a>
+          </article>
+          <article class="download-card">
+            <div class="card-heading">
+              <div class="platform-mark ios-mark" aria-hidden="true">iOS</div>
+              <div><h3>iPhone / iPad</h3><p class="version">1.6（100155） · IPA · 55.2 MB</p></div>
+            </div>
+            <p>未签名。下载后用全能签签名，再安装。</p>
+            <a class="button button-secondary package-download" href="https://github.com/zz10tir1991/dazizai-download/releases/download/download-1.6/DazizaiIOS-100155-unsigned.ipa" download>下载 iOS 未签名 IPA <span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="wrap help" aria-labelledby="help-title">
+      <div class="section-intro"><h2 id="help-title">安装帮助</h2></div>
+      <details id="wechat-instructions">
         <summary>在微信里点下载没反应？</summary>
         <div class="help-body">
-          <p>点微信右上角「···」，选择「在浏览器打开」。iPhone 可用 Safari，安卓可用系统浏览器。返回网页后再点下载。</p>
+          <p>点微信右上角「···」，选择「在浏览器打开」或「在 Safari 中打开」。网页在浏览器中打开后，再点下载按钮。</p>
         </div>
       </details>
       <details>
@@ -71,13 +141,19 @@
             <li>打开全能签，从「文件」页导入 IPA。请先准备可用的证书和匹配的描述文件。</li>
             <li>在「应用 → 未签名」选择大自在禅并签名，再到「已签名」点「安装」。</li>
           </ol>
-          <a class="text-link" href="./assets/iphone-install-guide.png">查看全能签图文安装指南 <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="./assets/iphone-install-guide.png">查看全能签安装长图 <span aria-hidden="true">↗</span></a>
         </div>
       </details>
       <details>
         <summary>安卓下载后怎么安装？</summary>
         <div class="help-body">
-          <p>从浏览器下载列表或「文件管理 → 下载」打开 APK。如果系统要求授权，按提示允许当前浏览器或文件管理应用安装，完成后可关掉该权限。</p>
+          <p>从浏览器的下载列表或「文件管理 → 下载」打开 APK。若系统要求授权，按提示允许当前浏览器或文件管理应用安装，完成后可以关闭该权限。</p>
+        </div>
+      </details>
+      <details>
+        <summary>浏览器里下载太慢或中途失败？</summary>
+        <div class="help-body">
+          <p>两个安装包各约 55 MB。可切换到 Wi‑Fi 或移动数据后重试。如果换网后仍无法连接，可请发给你链接的人通过微信直接发送原安装文件。</p>
         </div>
       </details>
       <details>
@@ -89,6 +165,27 @@
       </details>
     </section>
   </main>
-  <footer class="wrap footer"><a class="brand" href="./">大自在禅</a><a href="#download">返回下载 ↑</a></footer>
+
+  <dialog class="wechat-dialog" id="wechat-dialog" aria-labelledby="wechat-title" aria-describedby="wechat-steps">
+    <div class="dialog-heading">
+      <h2 id="wechat-title">用浏览器继续下载</h2>
+      <form method="dialog"><button type="submit" class="close-button" aria-label="关闭下载提示">×</button></form>
+    </div>
+    <ol id="wechat-steps">
+      <li>点微信页面右上角 <strong>「···」</strong></li>
+      <li>选择<strong>「在浏览器打开」</strong>或<strong>「在 Safari 中打开」</strong></li>
+      <li>在浏览器里重新点下载按钮</li>
+    </ol>
+    <p class="manual-copy">菜单里没有这个选项时，可以复制网址，手动粘贴到浏览器。</p>
+    <label for="copy-address" class="sr-only">大自在禅网址</label>
+    <input id="copy-address" type="url" readonly autocomplete="off" hidden>
+    <p class="copy-status" id="copy-status" role="status"></p>
+    <button type="button" class="button button-primary" id="wechat-copy">复制下载页网址</button>
+    <a class="text-link direct-download" id="wechat-direct" download hidden>仍在微信里尝试下载</a>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row"><a class="brand" href="./">大自在禅</a><a href="#download">返回下载 ↑</a></div>
+  </footer>
 </body>
 </html>
